@@ -52,3 +52,21 @@ This mod displays your current in-game coordinates (N/S, E/W, Height) directly b
 
 ## License
 MIT
+
+## Console Commands
+
+The mod provides a set of in-game console commands for customizing the coordinate overlay. Open the in-game console (press F1) and use the following commands:
+
+| Command | Description | Example |
+|---------|-------------|---------|
+| `dl` | Shows current settings and usage help | `dl` |
+| `dl show` | Shows current settings | `dl show` |
+| `dl set displayxy on|off` | Show/hide the X/Y (N/E/S/W) coordinates | `dl set displayxy on` |
+| `dl set displayheight on|off` | Show/hide the height (H) value | `dl set displayheight off` |
+| `dl set movex <int>` | Move the overlay horizontally (pixels) | `dl set movex 50` |
+| `dl set movey <int>` | Move the overlay vertically (pixels) | `dl set movey -20` |
+| `dl set fontcolor #RRGGBB` or `#RRGGBBAA` | Set the font color (hex) | `dl set fontcolor #FFAA00` |
+| `dl set fontsize <1-40>` | Set the font size | `dl set fontsize 32` |
+
+- All changes are saved automatically to `config.xml` in the mod folder.
+- Use `dl` or `dl show` to review your current settings at any time.

@@ -1,2 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- DisplayLocation Mod UI: Adds coordinates below the top UI bar -->
+<?xml version="1.0" encoding="utf-8"?>
+<DisplayLocation>
+    <displayXY>true</displayXY>
+    <displayHeight>true</displayHeight>
+    <moveX>0</moveX>
+    <moveY>55</moveY>
+    <fontColor>#FFFFFF</fontColor>
+    <fontSize>25</fontSize>
+</DisplayLocation>
