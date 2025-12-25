@@ -1,0 +1,39 @@
+# Ignore Visual Studio build files
+*.obj
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+*.vspscc
+*.vssscc
+*.suo
+*.user
+*.sln.docstates
+*.sln.ide
+*.sln.iml
+*.sln
+*.csproj.user
+*.dbmdl
+*.bak
+*.swp
+*.tmp
+*.ide
+*.ipch
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.vscode/
+# Ignore build output
+bin/
+obj/
+# Ignore mod output
+Mod/DisplayLocation/*.bak
+Mod/DisplayLocation/*.tmp
+# Ignore OS generated files
+.DS_Store
+Thumbs.db

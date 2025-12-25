@@ -12,7 +12,7 @@
   </ItemGroup>
 
   <PropertyGroup>
-    <ModOutputRoot>$(ProjectDir)Mod\AttitudeIndicator\</ModOutputRoot>
+    <ModOutputRoot>$(ProjectDir)Mod\DisplayLocation\</ModOutputRoot>
     <ModBinDir>$(ModOutputRoot)</ModBinDir>
   </PropertyGroup>
 
