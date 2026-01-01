@@ -427,6 +427,12 @@ public class DisplayLocation : MonoBehaviour
                 return;
             }
 
+            if (ShouldHideForUI(player))
+            {
+                _text = "";
+                return;
+            }
+
             _text = FormatCoords(player.position, cfg.displayXY, cfg.displayHeight);
         }
         catch
@@ -511,6 +517,30 @@ public class DisplayLocation : MonoBehaviour
         if (showXY) return $"{ns}: {nsVal}  {ew}: {ewVal}";
         if (showH) return $"H: {h}";
         return "";
+    }
+
+    private static bool ShouldHideForUI(EntityPlayerLocal player)
+    {
+        try
+        {
+            var ui = LocalPlayerUI.GetUIForPlayer(player);
+            var wm = ui?.windowManager;
+            if (wm != null && (wm.IsModalWindowOpen() || wm.IsCursorWindowOpen()))
+                return true;
+
+            if (LocalPlayerUI.AnyModalWindowOpen())
+                return true;
+
+            var gm = GameManager.Instance;
+            if (gm?.m_GUIConsole != null && gm.m_GUIConsole.isShowing)
+                return true;
+        }
+        catch
+        {
+            return true;
+        }
+
+        return false;
     }
 
     public static bool TryParseHexColor(string input, out Color color)
